@@ -1,0 +1,20 @@
+{
+    "maqueen.IR_read_version": "Načte verzi robota, např. `Maqueen V4.0`.",
+    "maqueen.Ultrasonic": "Vrátí vzdálenost robota od překážky v cm.",
+    "maqueen.ltEvent": "Spustí obsah bloku, pokud zvolený senzor čáry najde nebo nenajde čáru.",
+    "maqueen.ltEvent|param|value": "senzor čáry, např. Patrol1.PatrolLeft",
+    "maqueen.ltEvent|param|vi": "logická hodnota senzoru čáry, např. Voltage.High",
+    "maqueen.motorRun": "Roztočí motor zadaným směrem a rychlostí.",
+    "maqueen.motorRun|param|direction": "směr otáčení, např. Direction.CW",
+    "maqueen.motorRun|param|index": "motor k roztočení, např. Motors.M1",
+    "maqueen.motorRun|param|speed": "rychlost otáčení, např. 100",
+    "maqueen.motorStop": "Zastaví vybraný motor.",
+    "maqueen.motorStop|param|motors": "motor, který chceš zastavit",
+    "maqueen.readPatrol": "Načte logickou hodnotu ze senzoru čáry (1 = čára přítomna, 0 = čára není přítomna).",
+    "maqueen.readPatrol|param|patrol": "senzor čáry, např. Patrol.PatrolLeft",
+    "maqueen.servoRun": "Nastaví úhel natočení servomotoru.",
+    "maqueen.writeLED": "Zapne, nebo vypne vybranou LED.",
+    "maqueen.writeLED|param|led": "LED, kterou chceš zapnout nebo vypnout.",
+    "maqueen.writeLED|param|ledswitch": "přepínač stavu, např. LedSwitch.turnOn",
+    "maqueencb": "@file pxt-maqueen/maqueen.ts\n@brief DFRobot's maqueen makecode library.\n@n [Get the module here](https://www.dfrobot.com.cn/goods-1802.html)\n@n This is a MakeCode graphical programming education robot.\n* @copyright    [DFRobot](http://www.dfrobot.com), 2016\n@copyright    MIT Lesser General Public License\n* @author [email](jie.tang@dfrobot.com)\n@date  2019-10-08"
+}

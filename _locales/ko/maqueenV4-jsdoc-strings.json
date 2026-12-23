@@ -1,0 +1,14 @@
+{
+    "maqueen.IR_read": "적외선 센서가 수신한 값을 반환합니다.",
+    "maqueen.IR_read_version": "펌웨어 버전 정보를 반환합니다.",
+    "maqueen.IR_callbackUser": "적외선 센서가 데이터를 수신했을 때 지정된 작업을 실행합니다.",
+    "maqueen.Ultrasonic": "초음파 센서가 측정한 거리를 반환합니다.",
+    "maqueen.ltEvent": ".",
+    "maqueen.motorRun": "모터의 회전 방향과 속도를 설정합니다.",
+    "maqueen.motorStop": "모터 회전을 정지합니다.",
+    "maqueen.readPatrol": "라인 트레이싱 센서의 값을 읽습니다.",
+    "maqueen.servoRun": "서보 모터의 각도를 제어합니다.",
+    "maqueen.writeLED": "차량의 LED를 켜거나 끕니다.",
+    "maqueenIR.initIR": "적외선 수신 센서를 초기화합니다.",
+    "maqueenIR.onPressEvent": "적외선 센서가 데이터를 수신했을 때 코드를 실행합니다."
+}

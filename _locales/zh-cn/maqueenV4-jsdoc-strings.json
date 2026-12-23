@@ -1,0 +1,14 @@
+{
+    "maqueen.IR_read": "返回红外传感器接收到的值.",
+    "maqueen.IR_read_version": "版本信息.",
+    "maqueen.IR_callbackUser": "执行红外传感器接收到数据时的操作",
+    "maqueen.Ultrasonic": "返回超声波传感器测量的距离.",
+    "maqueen.ltEvent": ".",
+    "maqueen.motorRun": "设置电机的方向和速度.",
+    "maqueen.motorStop": "停止电机转动.",
+    "maqueen.readPatrol": "读取巡线传感器",
+    "maqueen.servoRun": "控制舵机角度.",
+    "maqueen.writeLED": "打开/关闭LED.",
+    "maqueenIR.initIR": "初始化红外传感器",
+    "maqueenIR.onPressEvent": "当红外传感器接收到数据时."
+}

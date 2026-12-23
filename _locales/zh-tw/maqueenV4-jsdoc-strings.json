@@ -1,0 +1,14 @@
+{
+    "maqueen.IR_read": "返回紅外傳感器接收到的值。",
+    "maqueen.IR_read_version": "版本信息。",
+    "maqueen.IR_callbackUser": "執行紅外傳感器接收到數據時的操作",
+    "maqueen.Ultrasonic": "返回超聲波傳感器測量的距離。",
+    "maqueen.ltEvent": ".",
+    "maqueen.motorRun": "設置電機的方向和速度。",
+    "maqueen.motorStop": "停止電機轉動。",
+    "maqueen.readPatrol": "讀取巡線傳感器",
+    "maqueen.servoRun": "控制舵機角度。",
+    "maqueen.writeLED": "打開 / 關閉 LED。",
+    "maqueenIR.initIR": "初始化紅外傳感器",
+    "maqueenIR.onPressEvent": "當紅外傳感器接收到數據時。"
+}
