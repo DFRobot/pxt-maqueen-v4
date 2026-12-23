@@ -23,7 +23,5 @@
     "maqueen.motorStop|block": "Stop le moteur|%motors",
     "maqueen.readPatrol|block": "Lire détecteur|%patrol",
     "maqueen.Ultrasonic|block": "Lire la distance du capteur à ultrasons (en cm)",
-    "maqueen.writeLED|block": "%ledswitch|la led|%led",
-    "maqueen|block": "Maqueen v4",
-    "{id:category}maqueen": "Maqueen v4"
+    "maqueen.writeLED|block": "%ledswitch|la led|%led"
 }

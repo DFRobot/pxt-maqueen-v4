@@ -33,8 +33,6 @@
     "maqueenIR.initIR|block": "赤外線：|%pin|に接続",
     "maqueenIRV2.onPressEvent|block": "赤外線（V2）：|%btn|ボタンが押されたとき",
     "maqueenIRV2.initIR|block": "赤外線（V2）：|%pin|に接続",
-    "maqueen|block": "Maqueen v4",
     "maqueenIR|block": "Maqueen 赤外線",
-    "{id:category}MaqueenIR": "Maqueen 赤外線",
-    "{id:category}maqueen": "Maqueen v4"
+    "{id:category}MaqueenIR": "Maqueen 赤外線"
 }

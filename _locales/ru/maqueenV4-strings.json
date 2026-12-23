@@ -30,7 +30,5 @@
     "maqueenIR.initIR|block": "ИК: подключить к|%pin",
     "maqueenIR.onPressEvent|block": "ИК: кнопка|%btn|нажата",
     "maqueenIR|block": "Maqueen ИК",
-    "maqueen|block": "Maqueen v4",
-    "{id:category}MaqueenIR": "Maqueen ИК",
-    "{id:category}maqueen": "Maqueen v4"
+    "{id:category}MaqueenIR": "Maqueen ИК"
 }

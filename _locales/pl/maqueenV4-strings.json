@@ -31,7 +31,5 @@
     "maqueenIR.initIR|block": "IR: podłącz do|%pin",
     "maqueenIR.onPressEvent|block": "IR: po naciśnięciu przycisku|%btn",
     "maqueenIR|block": "Maqueen IR",
-    "maqueen|block": "Maqueen v4",
-    "{id:category}MaqueenIR": "Maqueen IR",
-    "{id:category}maqueen": "Maqueen v4"
+    "{id:category}MaqueenIR": "Maqueen IR"
 }

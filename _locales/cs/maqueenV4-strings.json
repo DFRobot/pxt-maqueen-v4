@@ -27,8 +27,6 @@
     "maqueen.servoRun|param|angle": "úhel natočení servomotoru, např. 90",
     "maqueen.servoRun|param|index": "servomotor, např. Servos.S1",
     "maqueen.writeLED|block": "nastav |%led(levou) LED na |%ledswitch(zapnuto)",
-    "maqueen|block": "Maqueen v4",
     "{id:category}KV": "KV",
-    "{id:group}Maqueen_v5": "Maqueen_v5",
-    "{id:category}maqueen": "Maqueen v4"
+    "{id:group}Maqueen_v5": "Maqueen_v5"
 }

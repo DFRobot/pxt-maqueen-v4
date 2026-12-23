@@ -19,7 +19,5 @@
     "maqueen.IR_read|block": "Leer IR",
     "maqueen.servoRun|block": "Servomotor|%index|ángulo|%angle",
     "maqueen.IR_read_version|block": "versión IR",
-    "maqueen.Motors.All|block": "ambos",
-    "maqueen|block": "Maqueen v4",
-    "{id:category}maqueen": "Maqueen v4"
+    "maqueen.Motors.All|block": "ambos"
 }

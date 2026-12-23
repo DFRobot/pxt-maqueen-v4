@@ -24,7 +24,5 @@
     "maqueen.Voltage.Low|block": "lav",
     "maqueen.ltEvent|block": "Når|%value linjesensor er|%vi",
     "maqueen.IR_callbackUserV2|block": "Når Infrarød mottar ",
-    "maqueen.IR_readV2|block": "Les Infrarød tast",
-    "maqueen|block": "Maqueen v4",
-    "{id:category}maqueen": "Maqueen v4"
+    "maqueen.IR_readV2|block": "Les Infrarød tast"
 }

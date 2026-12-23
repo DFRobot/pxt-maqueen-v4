@@ -20,7 +20,5 @@
     "maqueen.motorStop|block": "parar motor|%motors",
     "maqueen.readPatrol|block": "ler batedor|%patrol",
     "maqueen.servoRun|block": "servo|%index|angulo|%angle",
-    "maqueen.writeLED|block": "leds|%led|estado:|%ledswitch",
-    "maqueen|block": "Maqueen v4",
-    "{id:category}maqueen": "Maqueen v4"
+    "maqueen.writeLED|block": "leds|%led|estado:|%ledswitch"
 }
